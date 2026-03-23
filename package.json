@@ -1,0 +1,9 @@
+{
+  "name": "generate-report",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "npm install --prefix server",
+    "start": "node server/index.js"
+  }
+}
